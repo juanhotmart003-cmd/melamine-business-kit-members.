@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melamine Business Kit · Member Area</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E1F3D;--navy2:#13284D;--navy3:#1B3563;--or:#F07A2E;--or2:#FF6A00;--bg:#F5F7FA;--ink:#1B2433;--mut:#6B7785;--line:#E3E7ED;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.disp{font-family:Poppins,Inter,sans-serif;letter-spacing:-.01em}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:99}
+/* layout */
+.app{display:flex;min-height:100vh}
+.side{width:280px;flex:0 0 280px;background:var(--navy);color:#fff;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column}
+.brand{padding:22px 18px 18px;border-bottom:1px solid rgba(255,255,255,.08)}
+.badge{display:inline-block;background:var(--or);color:#fff;font-size:11px;font-weight:700;letter-spacing:.14em;border-radius:99px;padding:4px 12px}
+.brand h1{font-size:19px;margin-top:12px;line-height:1.15}.brand .s1{font-size:14px;color:#C9D3E3;margin-top:2px}.brand .s2{font-size:12.5px;color:#8FA0BA;margin-top:8px}
+.nav{padding:14px 8px;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav a{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:10px;color:#E6ECF5;font-weight:500;font-size:15px;margin-bottom:3px}
+.nav a:hover{background:rgba(255,255,255,.06)}
+.nav a.on{background:var(--or);color:#fff;box-shadow:0 6px 16px rgba(240,122,46,.35)}
+.nav .cnt{margin-left:auto;background:rgba(255,255,255,.14);border-radius:99px;font-size:12px;font-weight:600;padding:2px 9px}
+.nav .cnt.o{background:var(--or)}
+.nav a.on .cnt{background:rgba(255,255,255,.25)}
+.ico{width:20px;height:20px;flex:0 0 20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sec{padding:16px 8px}.sec h4{font-size:11.5px;letter-spacing:.16em;color:#8FA0BA;padding:0 14px 8px;font-weight:600}
+.sec a{display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:8px;font-size:13px;color:#C9D3E3;font-weight:500}
+.sec a:hover,.sec a.on{background:rgba(255,255,255,.07);color:#fff}
+.sec a .n{font-family:Poppins;color:var(--or);font-weight:600;width:22px}
+.sec a .c{margin-left:auto;font-size:11px;background:rgba(255,255,255,.1);border-radius:99px;padding:1px 8px}
+.help{margin:auto 12px 16px;background:var(--navy2);border-radius:12px;padding:14px;font-size:13px;color:#C9D3E3}
+.help b{color:#fff;display:block;margin-bottom:4px}.help a{color:var(--or);font-weight:600;word-break:break-all}
+.main{flex:1;min-width:0;padding:26px 34px 50px}
+/* topbar */
+.top{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;gap:12px;align-items:center;box-shadow:0 2px 10px rgba(14,31,61,.04)}
+.search{flex:1;min-width:0;display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:#FAFBFC}
+.search input{border:0;outline:0;background:none;font:inherit;flex:1;color:var(--ink)}
+.search button{border:0;background:none;color:var(--mut);cursor:pointer;font-size:18px;line-height:1}
+select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;color:var(--ink)}
+.menu{display:none;border:0;background:var(--navy);color:#fff;border-radius:10px;padding:10px 12px;cursor:pointer}
+/* hero */
+.hero{margin-top:24px;background:linear-gradient(120deg,#0E1F3D 0%,#163063 100%);border-radius:24px;color:#fff;padding:40px 44px;display:flex;gap:34px;align-items:center;position:relative;overflow:hidden}
+.hero:after{content:'';position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:rgba(255,106,0,.08)}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,140,60,.5);background:rgba(255,106,0,.1);color:#FFA35C;font-weight:700;letter-spacing:.12em;font-size:12px;border-radius:99px;padding:7px 14px}
+.hero h2{font-size:42px;line-height:1.1;margin:18px 0 14px}
+.hero p{color:#C9D3E3;font-size:16.5px;max-width:620px}
+.btns{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:12px 20px;font-weight:600;font-size:15px;cursor:pointer;border:0;font-family:Inter}
+.btn.or{background:var(--or);color:#fff;box-shadow:0 8px 20px rgba(240,122,46,.35)}.btn.or:hover{background:#E36A1C}
+.btn.gh{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.22)}
+.btn.ln{background:#fff;color:var(--navy);border:1px solid var(--line)}.btn.ln:hover{border-color:var(--or);color:var(--or)}
+.btn.sm{padding:8px 13px;font-size:13.5px;border-radius:10px}
+.stats{display:flex;flex-direction:column;gap:12px;min-width:300px;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px 20px;display:flex;align-items:center;gap:18px}
+.stat b{font-family:Poppins;color:#FFA35C;font-size:32px;min-width:62px;line-height:1}.stat span{color:#E6ECF5;font-size:14.5px}
+/* sections */
+.sh{display:flex;justify-content:space-between;align-items:flex-end;margin:36px 0 16px;gap:16px;flex-wrap:wrap}
+.sh h2{font-size:26px}.sh p{color:var(--mut);margin-top:4px}
+.sh a.more{color:var(--or);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+.mcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.mcard:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(14,31,61,.1);border-color:#D2D9E3}
+.mcard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--navy)}
+.mcard .b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.mcard .row{display:flex;justify-content:space-between;align-items:center}
+.mcard .num{font-family:Poppins;color:var(--or);font-weight:600;font-size:14px;letter-spacing:.06em}
+.chip{font-size:12px;font-weight:600;color:var(--navy);border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:#FAFBFC}
+.mcard h3{font-size:18px;line-height:1.25}.mcard p{color:var(--mut);font-size:14px}
+.mcard .go{margin-top:auto;padding-top:8px;color:var(--or);font-weight:600;font-size:14px}
+.callout{margin-top:30px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--or);border-radius:16px;padding:22px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.callout h3{font-size:19px}.callout p{color:var(--mut);margin-top:4px;max-width:720px}
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.step b{display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-family:Poppins;margin-bottom:8px}
+.step h4{font-size:15px;margin-bottom:3px}.step p{font-size:13.5px;color:var(--mut)}
+/* module page */
+.crumb{margin-top:22px;color:var(--mut);font-size:14px}.crumb a{color:var(--or);font-weight:600}
+.mhead{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:grid;grid-template-columns:1.15fr 1fr}
+.mhead img{width:100%;height:100%;object-fit:cover;object-position:left center;display:block;min-height:260px;background:#0B2344}
+.mhead .t{padding:28px 30px;display:flex;flex-direction:column;gap:10px}
+.mhead h2{font-size:30px;line-height:1.15}.mhead p{color:#4A5565}
+.tip{background:#FFF4EB;border:1px solid #FFD9BD;border-radius:12px;padding:12px 14px;font-size:14px;color:#7A3D12}
+.tip b{color:var(--or2)}
+.files{display:flex;flex-direction:column;gap:12px}
+.file{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;gap:16px;align-items:center}
+.file .th{width:74px;height:96px;flex:0 0 74px;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#F0F3F7;display:flex;align-items:center;justify-content:center}
+.file .th img{width:100%;height:100%;object-fit:cover;object-position:top}
+.file .i{flex:1;min-width:0}.file h4{font-size:16px;font-family:Poppins}.file .m{color:var(--mut);font-size:13.5px;margin-top:2px}
+.file .mod{font-size:12px;color:var(--or);font-weight:600;letter-spacing:.04em}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;border-radius:6px;padding:2px 7px;margin-right:6px;color:#fff}
+.t-pdf{background:#E5484D}.t-xlsx{background:#1F9D55}.t-docx{background:#2B6CB0}.t-pptx{background:#D9622B}.t-txt{background:#6B7785}.t-sheet{background:#0F9D58}
+.acts{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.fav{border:1px solid var(--line);background:#fff;border-radius:10px;width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:#9AA5B4}
+.fav.on{color:#E5484D;border-color:#F5C2C3;background:#FFF5F5}.fav.on .ico{fill:#E5484D}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.gal figure{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in}
+.gal img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}.gal.st img{aspect-ratio:9/16}
+.gal figcaption{font-size:13px;font-weight:600;padding:8px 10px}
+.seg{display:inline-flex;background:#EDF0F5;border-radius:10px;padding:3px}.seg button{border:0;background:none;padding:7px 14px;border-radius:8px;font:inherit;font-weight:600;font-size:13.5px;cursor:pointer;color:var(--mut)}
+.seg button.on{background:#fff;color:var(--navy);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.empty{background:#fff;border:1px dashed #CBD3DE;border-radius:16px;padding:34px;text-align:center;color:var(--mut)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer;font-family:Poppins}.faq p{color:#4A5565;margin-top:8px}
+footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.lb{position:fixed;inset:0;background:rgba(8,16,32,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+@media (max-width:960px){
+ .side{position:fixed;left:-290px;z-index:40;transition:.2s}.side.open{left:0}
+ .menu{display:inline-block}.main{padding:16px}
+ .hero{flex-direction:column;padding:28px 22px;align-items:stretch}.hero h2{font-size:31px}.stats{min-width:0}
+ .mhead{grid-template-columns:1fr}.mhead img{min-height:0;aspect-ratio:16/9}
+ .file{flex-wrap:wrap}.acts{width:100%;justify-content:flex-start}
+ .top select{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to main content</a>
+<div class="app">
+<aside class="side" id="side">
+  <div class="brand"><span class="badge">MEMBER AREA</span><h1>Melamine Business Kit</h1><div class="s1">Build. Price. Sell.</div><div class="s2">Your toolkit to sell the furniture you build</div></div>
+  <nav class="nav" id="nav"></nav>
+  <div class="sec"><h4>BROWSE BY MODULE</h4><div id="modnav"></div></div>
+  <div class="help"><b>Need help?</b>Write to <a href="mailto:onlinesupp.on@gmail.com">onlinesupp.on@gmail.com</a> with your purchase email.</div>
+</aside>
+<main class="main" id="content">
+  <div class="top">
+    <button class="menu" id="menu" aria-label="Open menu">☰</button>
+    <label class="search"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" placeholder="Search files, modules, templates…" aria-label="Search"><button id="clr" aria-label="Clear">×</button></label>
+    <select id="sort" aria-label="Sort files"><option value="mod">Module order</option><option value="az">Name (A - Z)</option><option value="za">Name (Z - A)</option></select>
+  </div>
+  <div id="view"></div>
+  <footer><span>Melamine Business Kit · Member area</span><span>Digital material for personal use</span></footer>
+</main>
+</div>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const MODULES=[{"id": "00", "title": "Start Here", "short": "Your first hour with the kit", "icon": "flag", "tip": "Read this first. It takes 5 minutes and tells you exactly what to do in your first hour.", "desc": "Welcome to the Melamine Business Kit. Your plans show you how to build; this kit helps you price, show and sell what you build. Start here to see what's inside and the order to use it.", "files": [{"path": "files/00_Start_Here/00_Start_Here.pdf", "label": "Start Here", "kind": "pdf", "thumb": "img/thumbs/start.jpg", "size": 146792, "desc": "2 pages \u00b7 What is inside and your first hour"}]}, {"id": "01", "title": "Pricing & Profit Calculator", "short": "Total cost, minimum price, suggested price and profit", "icon": "calc", "tip": "Fill in the Settings tab once (currency, units, labour rate, margin). Then use Product Costs and Pricing for every quote.", "desc": "Type your real local costs (sheets, edge banding, hardware, labour, delivery) in any currency and see your total cost, break-even price, suggested price, margin and estimated profit per piece and per order. Includes a margin vs markup explanation and a filled-in example with fictional numbers.", "sheet": "https://docs.google.com/spreadsheets/d/1-EjdXPNxJOCPIwXq7xv5T-uc7BQABYsmSBEaApen9Y0/copy", "files": [{"path": "files/01_Pricing_Profit_Calculator/01_Pricing_Profit_Calculator.xlsx", "label": "Pricing & Profit Calculator (Excel)", "kind": "xlsx", "thumb": "img/thumbs/calc.jpg", "size": 27459, "desc": "6 tabs \u00b7 Works in Excel, Numbers and LibreOffice"}]}, {"id": "02", "title": "30 Furniture Products to Build & Sell", "short": "What to offer first, with plan pages", "icon": "grid", "tip": "Choose 1 or 2 Starter or Intermediate products to begin. Each page tells you which page of your plans to build from.", "desc": "A commercial catalog of 30 real projects from your Melamine Furniture Plans: plan page, main dimensions, parts, panel area, edge banding, hardware, difficulty, who it is for, customization ideas, price fields and one ad idea for each.", "files": [{"path": "files/02_30_Furniture_Products/02_30_Furniture_Products_to_Build_and_Sell.pdf", "label": "30 Furniture Products to Build & Sell", "kind": "pdf", "thumb": "img/thumbs/catalog.jpg", "size": 2871238, "desc": "34 pages \u00b7 30 product pages"}]}, {"id": "03", "title": "First Customers Playbook", "short": "Showcase, local promotion, quotes and referrals", "icon": "book", "tip": "Read it once (about 40 minutes), then follow the 7-day action plan on pages 14 and 15.", "desc": "A practical guide to your first customers: choose your first offer, build a simple showcase, photograph your furniture, write listings, use Marketplace, local groups and WhatsApp, qualify people, send clear quotes, follow up, deliver and get referrals. Includes a 7-day action plan and a lead tracker.", "files": [{"path": "files/03_First_Customers_Playbook/03_First_Customers_Playbook.pdf", "label": "First Customers Playbook", "kind": "pdf", "thumb": "img/thumbs/playbook.jpg", "size": 434948, "desc": "17 pages \u00b7 11 chapters + 7-day plan"}]}, {"id": "04", "title": "25 Ready-to-Use Sales Scripts", "short": "What to say, from \"How much?\" to referral", "icon": "chat", "tip": "Save your most used scripts as WhatsApp Business quick replies. Replace every [field] before sending.", "desc": "25 short messages in 5 categories: first contact and qualifying, sending the quote, respectful follow-ups, price/timing/customization objections, and order confirmation, after-sale and referrals. Includes a plain-text file so you can copy and paste quickly.", "files": [{"path": "files/04_Sales_Scripts/04_25_Sales_Scripts.pdf", "label": "25 Ready-to-Use Sales Scripts", "kind": "pdf", "thumb": "img/thumbs/scripts.jpg", "size": 297615, "desc": "8 pages \u00b7 25 scripts with shortcuts"}, {"path": "files/04_Sales_Scripts/04_25_Sales_Scripts_copy-paste.txt", "label": "Scripts \u2014 copy & paste text", "kind": "txt", "thumb": "img/thumbs/scriptsp3.jpg", "size": 9280, "desc": "Plain text \u00b7 All 25 scripts"}]}, {"id": "05", "title": "10 Editable Marketing Templates", "short": "Posts and stories ready for your photos", "icon": "image", "tip": "In Canva: Create a design \u2192 Import file \u2192 upload the template file. Replace the sample photos with photos of your own work.", "desc": "10 designs in two sizes, feed (1080 \u00d7 1080) and story (1080 \u00d7 1920): showcase, free quote call, customization, finish comparison, local service, before/after, delivered today, behind the scenes, customer review and availability. Edit them in Canva, PowerPoint, Keynote or Google Slides.", "gallery": true, "files": [{"path": "files/05_Marketing_Templates/05_Marketing_Templates_Feed_1080x1080.pptx", "label": "Templates \u2014 Feed 1080 \u00d7 1080", "kind": "pptx", "thumb": "img/thumbs/feed.jpg", "size": 242485, "desc": "10 designs \u00b7 Canva-ready"}, {"path": "files/05_Marketing_Templates/05_Marketing_Templates_Story_1080x1920.pptx", "label": "Templates \u2014 Story 1080 \u00d7 1920", "kind": "pptx", "thumb": "img/thumbs/story.jpg", "size": 279873, "desc": "10 designs \u00b7 Canva-ready"}, {"path": "files/05_Marketing_Templates/05_How_to_Edit_the_Templates.pdf", "label": "How to Edit the Templates", "kind": "pdf", "thumb": "img/thumbs/tplhow.jpg", "size": 133390, "desc": "1 page \u00b7 Canva, PowerPoint, Google Slides"}]}, {"id": "06", "title": "Professional Business Documents", "short": "Confirm, get paid, deliver and guarantee", "icon": "doc", "tip": "Fill in the [fields] with your details. Adapt payment, cancellation and warranty terms to the laws of your country.", "desc": "Four ready-to-fill documents in Word (editable) and PDF: Order Confirmation, Payment Terms, Delivery & Acceptance Checklist and Simple Warranty.", "files": [{"path": "files/06_Business_Documents/01_Order_Confirmation.docx", "label": "Order Confirmation (Word)", "kind": "docx", "thumb": "img/thumbs/01_Order_Confirmation.jpg", "size": 13384, "desc": "Order details, totals, deposit and signatures"}, {"path": "files/06_Business_Documents/01_Order_Confirmation.pdf", "label": "Order Confirmation (PDF)", "kind": "pdf", "thumb": "img/thumbs/01_Order_Confirmation.jpg", "size": 64923, "desc": "Order details, totals, deposit and signatures"}, {"path": "files/06_Business_Documents/02_Payment_Terms.docx", "label": "Payment Terms (Word)", "kind": "docx", "thumb": "img/thumbs/02_Payment_Terms.jpg", "size": 13209, "desc": "Deposit, balance, changes, cancellation"}, {"path": "files/06_Business_Documents/02_Payment_Terms.pdf", "label": "Payment Terms (PDF)", "kind": "pdf", "thumb": "img/thumbs/02_Payment_Terms.jpg", "size": 51577, "desc": "Deposit, balance, changes, cancellation"}, {"path": "files/06_Business_Documents/03_Delivery_Acceptance_Checklist.docx", "label": "Delivery & Acceptance Checklist (Word)", "kind": "docx", "thumb": "img/thumbs/03_Delivery_Acceptance_Checklist.jpg", "size": 12992, "desc": "Before leaving, at delivery, acceptance"}, {"path": "files/06_Business_Documents/03_Delivery_Acceptance_Checklist.pdf", "label": "Delivery & Acceptance Checklist (PDF)", "kind": "pdf", "thumb": "img/thumbs/03_Delivery_Acceptance_Checklist.jpg", "size": 56832, "desc": "Before leaving, at delivery, acceptance"}, {"path": "files/06_Business_Documents/04_Simple_Warranty.docx", "label": "Simple Warranty (Word)", "kind": "docx", "thumb": "img/thumbs/04_Simple_Warranty.jpg", "size": 12961, "desc": "What is covered, how to claim, care tips"}, {"path": "files/06_Business_Documents/04_Simple_Warranty.pdf", "label": "Simple Warranty (PDF)", "kind": "pdf", "thumb": "img/thumbs/04_Simple_Warranty.jpg", "size": 43183, "desc": "What is covered, how to claim, care tips"}]}];
+const TEMPLATES=[{"n": 1, "feed": "img/templates/Feed_01.jpg", "story": "img/templates/Story_01.jpg", "name": "Furniture showcase"}, {"n": 2, "feed": "img/templates/Feed_02.jpg", "story": "img/templates/Story_02.jpg", "name": "Free quote call"}, {"n": 3, "feed": "img/templates/Feed_03.jpg", "story": "img/templates/Story_03.jpg", "name": "Make it yours"}, {"n": 4, "feed": "img/templates/Feed_04.jpg", "story": "img/templates/Story_04.jpg", "name": "Finish comparison"}, {"n": 5, "feed": "img/templates/Feed_05.jpg", "story": "img/templates/Story_05.jpg", "name": "Local service"}, {"n": 6, "feed": "img/templates/Feed_06.jpg", "story": "img/templates/Story_06.jpg", "name": "Before \u2192 after"}, {"n": 7, "feed": "img/templates/Feed_07.jpg", "story": "img/templates/Story_07.jpg", "name": "Delivered today"}, {"n": 8, "feed": "img/templates/Feed_08.jpg", "story": "img/templates/Story_08.jpg", "name": "Behind the scenes"}, {"n": 9, "feed": "img/templates/Feed_09.jpg", "story": "img/templates/Story_09.jpg", "name": "Customer review"}, {"n": 10, "feed": "img/templates/Feed_10.jpg", "story": "img/templates/Story_10.jpg", "name": "Now taking orders"}];
+const I={home:'<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',files:'<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>',
+folder:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',heart:'<path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/>',
+dl:'<path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',ext:'<path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>'};
+const svg=n=>`<svg class="ico" viewBox="0 0 24 24">${I[n]}</svg>`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ALL=MODULES.flatMap(m=>m.files.map(f=>({...f,mid:m.id,mtitle:m.title})));
+const KB=b=>b>1048576?(b/1048576).toFixed(1)+' MB':Math.max(1,Math.round(b/1024))+' KB';
+const TL={pdf:'PDF',xlsx:'EXCEL',docx:'WORD',pptx:'PPTX',txt:'TXT'};
+let favs=[];try{favs=JSON.parse(localStorage.getItem('mbk_favs')||'[]')}catch(e){}
+const saveFav=()=>{try{localStorage.setItem('mbk_favs',JSON.stringify(favs))}catch(e){}};
+function nav(){const r=location.hash||'#/';const items=[['#/','home','Home'],['#/files','files','All files',ALL.length],['#/modules','folder','Modules',MODULES.length],['#/favorites','heart','Favorites',favs.length,1],['#/help','help','Help']];
+ document.getElementById('nav').innerHTML=items.map(([h,i,t,c,o])=>`<a href="${h}" class="${(r===h||(h==='#/modules'&&r.startsWith('#/module/')))?'on':''}">${svg(i)}${t}${c!==undefined?`<span class="cnt ${o?'o':''}">${c}</span>`:''}</a>`).join('');
+ document.getElementById('modnav').innerHTML=MODULES.map(m=>`<a href="#/module/${m.id}" class="${r==='#/module/'+m.id?'on':''}"><span class="n">${m.id}</span>${esc(m.title)}<span class="c">${m.files.length}</span></a>`).join('');}
+function fileRow(f,showMod){const open=['pdf','txt'].includes(f.kind);const fid=f.path;
+ return `<div class="file"><div class="th">${f.thumb?`<img loading="lazy" src="${f.thumb}" alt="">`:''}</div>
+ <div class="i">${showMod?`<div class="mod">MODULE ${f.mid} · ${esc(f.mtitle)}</div>`:''}<h4>${esc(f.label)}</h4><div class="m"><span class="tag t-${f.kind}">${TL[f.kind]}</span>${esc(f.desc)} · ${KB(f.size)}</div></div>
+ <div class="acts">${open?`<a class="btn ln sm" href="${f.path}" target="_blank" rel="noopener">${svg('eye')}Open</a>`:''}<a class="btn or sm" href="${f.path}" download>${svg('dl')}Download</a>
+ <button class="fav ${favs.includes(fid)?'on':''}" data-fav="${esc(fid)}" aria-label="Add to favorites">${svg('heart')}</button></div></div>`;}
+function sorted(list){const s=document.getElementById('sort').value;const l=[...list];if(s==='az')l.sort((a,b)=>a.label.localeCompare(b.label));if(s==='za')l.sort((a,b)=>b.label.localeCompare(a.label));return l;}
+function mcard(m){return `<a class="mcard" href="#/module/${m.id}"><img loading="lazy" src="img/covers/${m.id}.jpg" alt=""><div class="b"><div class="row"><span class="num">MODULE ${m.id}</span><span class="chip">${m.files.length} file${m.files.length>1?'s':''}</span></div><h3>${esc(m.title)}</h3><p>${esc(m.short)}</p><span class="go">Open module →</span></div></a>`;}
+const V={
+home(){return `<section class="hero"><div style="position:relative;z-index:1;flex:1"><span class="pill">📐 MELAMINE BUSINESS KIT</span>
+ <h2>Turn the furniture you build into paid orders</h2><p>Price every piece with confidence, choose what to offer, find your first customers and close orders professionally. Everything is organized in 6 modules, ready to open or download.</p>
+ <div class="btns"><a class="btn or" href="#/module/00">${svg('home')}Start here</a><a class="btn gh" href="#/modules">${svg('folder')}Browse modules</a></div></div>
+ <div class="stats"><div class="stat"><b>6</b><span>Practical modules</span></div><div class="stat"><b>30</b><span>Products to build &amp; sell</span></div><div class="stat"><b>25</b><span>Ready-to-use sales scripts</span></div></div></section>
+ <div class="sh"><div><h2>Your Modules</h2><p>Open a module to view and download its files.</p></div><a class="more" href="#/files">View all files →</a></div>
+ <div class="grid">${MODULES.map(mcard).join('')}</div>
+ <div class="callout"><div><h3>New here? Follow this order</h3><p>Start Here → set up the calculator → pick 1–2 products from the catalog → follow the 7-day plan in the Playbook → use the scripts and templates → close with the documents.</p></div><a class="btn or" href="#/help">How to use the kit</a></div>`},
+modules(){return `<div class="sh"><div><h2>Modules</h2><p>Six resources to price, show and sell your furniture, plus a Start Here guide.</p></div></div><div class="grid">${MODULES.map(mcard).join('')}</div>`},
+module(id){const m=MODULES.find(x=>x.id===id);if(!m)return V.home();const i=MODULES.indexOf(m);const prev=MODULES[i-1],next=MODULES[i+1];
+ let extra='';
+ if(m.sheet)extra+=`<div class="file"><div class="th" style="background:#E8F5EE"><svg class="ico" viewBox="0 0 24 24" style="width:34px;height:34px;color:#0F9D58"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg></div><div class="i"><h4>Pricing &amp; Profit Calculator (Google Sheets)</h4><div class="m"><span class="tag t-sheet">SHEETS</span>Opens a page with a "Make a copy" button. The copy is saved in your own Google Drive.</div></div><div class="acts"><a class="btn or sm" href="${m.sheet}" target="_blank" rel="noopener">${svg('ext')}Make my copy</a></div></div>`;
+ let gal='';
+ if(m.gallery)gal=`<div class="sh"><div><h2>Preview the 10 designs</h2><p>Click to enlarge. Sample photos come from the plans: replace them with your own.</p></div><div class="seg" id="seg"><button class="on" data-g="feed">Feed</button><button data-g="story">Story</button></div></div><div class="gal" id="gal"></div>`;
+ return `<div class="crumb"><a href="#/modules">Modules</a> / Module ${m.id}</div>
+ <section class="mhead"><img src="img/covers/${m.id}.jpg" alt=""><div class="t"><span class="num" style="font-family:Poppins;color:var(--or);font-weight:600;letter-spacing:.08em">MODULE ${m.id}</span><h2>${esc(m.title)}</h2><p>${esc(m.desc)}</p><div class="tip"><b>How to use it:</b> ${esc(m.tip)}</div></div></section>
+ <div class="sh"><div><h2>Files</h2><p>${m.files.length+(m.sheet?1:0)} item${m.files.length+(m.sheet?1:0)>1?'s':''} in this module</p></div></div>
+ <div class="files">${extra}${sorted(m.files.map(f=>({...f,mid:m.id,mtitle:m.title}))).map(f=>fileRow(f,false)).join('')}</div>${gal}
+ <div class="btns" style="justify-content:space-between;margin-top:30px">${prev?`<a class="btn ln" href="#/module/${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a class="btn or" href="#/module/${next.id}">Next: ${esc(next.title)} →</a>`:''}</div>`},
+files(){const q=document.getElementById('q').value.trim().toLowerCase();const list=sorted(ALL.filter(f=>!q||(f.label+' '+f.desc+' '+f.mtitle+' '+f.kind).toLowerCase().includes(q)));
+ return `<div class="sh"><div><h2>${q?'Search results':'All files'}</h2><p>${list.length} file${list.length===1?'':'s'}${q?` for “${esc(q)}”`:''}</p></div></div><div class="files">${list.map(f=>fileRow(f,true)).join('')||'<div class="empty">No files found. Try another word, like “templates”, “warranty” or “price”.</div>'}</div>`},
+favorites(){const list=ALL.filter(f=>favs.includes(f.path));return `<div class="sh"><div><h2>Favorites</h2><p>Tap the heart on any file to keep it here.</p></div></div><div class="files">${list.map(f=>fileRow(f,true)).join('')||'<div class="empty">No favorites yet. Tap ♡ next to a file to save it here.</div>'}</div>`},
+help(){return `<div class="sh"><div><h2>How to use the kit</h2><p>Six steps to go from plans to paid orders.</p></div></div>
+ <div class="steps">${[['Read Start Here','Five minutes to see what is inside and plan your first hour.'],['Set up the calculator','Fill in Settings once: currency, units, labour rate and margin.'],['Pick 1–2 products','Use the catalog. Start with Starter or Intermediate pieces.'],['Price them','Use real costs from your supplier. Never quote below break-even.'],['Follow the 7-day plan','Showcase, Marketplace, groups, replies, quotes and follow-ups.'],['Close and deliver','Order confirmation, payment terms, checklist and warranty.']].map((s,i)=>`<div class="step"><b>${i+1}</b><h4>${s[0]}</h4><p>${s[1]}</p></div>`).join('')}</div>
+ <div class="sh"><div><h2>Questions</h2></div></div><div class="faq">
+ <details open><summary>How do I open the files?</summary><p>PDFs open in your browser or any PDF reader. The calculator opens in Excel, Numbers, LibreOffice or Google Sheets (use the “Make my copy” button). Word documents open in Word, Pages or Google Docs. Templates open in Canva, PowerPoint, Keynote or Google Slides.</p></details>
+ <details><summary>How do I edit the templates in Canva?</summary><p>In Canva, click Create a design → Import file and upload the Feed or Story file. Each page becomes an editable design. Replace the sample photos with photos of your own work and edit every text in [brackets].</p></details>
+ <details><summary>Does the calculator work with my currency?</summary><p>Yes. Type your currency code in Settings (ZAR, PHP, NGN, USD, GBP, KES, EUR…) and enter your local costs. No exchange rate is applied.</p></details>
+ <details><summary>Can I use the documents as they are?</summary><p>They are templates. Fill in your details and adapt payment, cancellation and warranty terms to the laws of your country.</p></details>
+ <details><summary>Does the kit guarantee sales?</summary><p>No. It gives you tools and a process. Results depend on your work, your prices, your costs and your local market.</p></details>
+ <details><summary>I need help</summary><p>Write to <a style="color:var(--or);font-weight:600" href="mailto:onlinesupp.on@gmail.com">onlinesupp.on@gmail.com</a> with your purchase email.</p></details></div>`}
+};
+function render(){const r=location.hash||'#/';let h;const q=document.getElementById('q').value.trim();
+ if(r.startsWith('#/module/'))h=V.module(r.split('/')[2]);else h=(V[r.slice(2)]||V.home)();
+ document.getElementById('view').innerHTML=h;nav();document.getElementById('side').classList.remove('open');
+ const g=document.getElementById('gal');if(g){const draw=k=>{g.className='gal'+(k==='story'?' st':'');g.innerHTML=TEMPLATES.map(t=>`<figure data-src="${t[k]}"><img loading="lazy" src="${t[k]}" alt="${esc(t.name)}"><figcaption>${t.n}. ${esc(t.name)}</figcaption></figure>`).join('')};draw('feed');
+  document.getElementById('seg').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on',x===b));draw(b.dataset.g)}}}
+document.addEventListener('click',e=>{const fb=e.target.closest('[data-fav]');if(fb){const id=fb.dataset.fav;favs=favs.includes(id)?favs.filter(x=>x!==id):[...favs,id];saveFav();fb.classList.toggle('on');nav();if(location.hash==='#/favorites')render();return}
+ const fig=e.target.closest('figure[data-src]');if(fig){const lb=document.getElementById('lb');lb.querySelector('img').src=fig.dataset.src;lb.classList.add('on');return}
+ if(e.target.closest('#lb'))document.getElementById('lb').classList.remove('on');});
+document.getElementById('q').addEventListener('input',()=>{if(location.hash!=='#/files')location.hash='#/files';else render()});
+document.getElementById('clr').onclick=()=>{document.getElementById('q').value='';render()};
+document.getElementById('sort').onchange=render;
+document.getElementById('menu').onclick=()=>document.getElementById('side').classList.toggle('open');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('lb').classList.remove('on')});
+window.addEventListener('hashchange',()=>{if(!location.hash.startsWith('#/files'))document.getElementById('q').value='';render();window.scrollTo(0,0)});
+render();
+</script>
+</body>
+</html>

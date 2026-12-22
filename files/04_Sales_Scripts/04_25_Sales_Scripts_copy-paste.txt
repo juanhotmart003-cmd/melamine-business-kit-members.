@@ -1,0 +1,209 @@
+MELAMINE BUSINESS KIT · 25 READY-TO-USE SALES SCRIPTS
+Copy, replace every [field] and send.
+
+============================================================
+FIRST CONTACT AND QUALIFYING
+============================================================
+
+01. Reply to "How much?"   (shortcut /price)
+When: Someone asks the price in a comment or chat.
+
+Hi [Customer Name]! Thanks for your interest in the [Furniture Type]. Every piece is made to order, so to give you an accurate price could you tell me the size of the space (width, height and depth) and the colour you like?
+
+----------------------------------------
+
+02. Reply with a "price from"   (shortcut /from)
+When: The person wants a number before sharing details.
+
+Hi [Customer Name]! The standard [Furniture Type] is [Size] and starts at [Price] in [Colour]. The final price depends on size, colour and delivery. Send me your measurements and I'll confirm it today.
+
+----------------------------------------
+
+03. Ask what they need it for   (shortcut /need)
+When: The request is vague ("I need some furniture").
+
+Happy to help! What would you like to store or organize: clothes, shoes, books, toys, the TV? And which room is it for? With that I can suggest the best option.
+
+----------------------------------------
+
+04. Ask for measurements and a photo   (shortcut /measure)
+When: You need to check the space before quoting.
+
+Could you send me a photo of the space and the measurements: width, height and depth? If there's a socket, window or skirting board nearby, let me know too so the piece fits perfectly.
+
+----------------------------------------
+
+05. Ask about date and delivery   (shortcut /when)
+When: Before quoting, to add delivery and plan your workload.
+
+Great, thanks! Two last questions: when would you like to have it, and should I deliver to [Area] (and install it), or will you pick it up?
+
+----------------------------------------
+
+============================================================
+SENDING AND EXPLAINING THE QUOTE
+============================================================
+
+06. Send the quote   (shortcut /quote)
+When: You have all the details and calculated the price.
+
+Here's your quote, [Customer Name]:
+• [Furniture Type], [Size], [Colour]
+• Includes: [What's included]
+Total: [Price]
+Ready by: [Delivery Date]
+A [Deposit %] deposit confirms the order. This quote is valid until [Valid Until].
+
+----------------------------------------
+
+07. Explain what's included   (shortcut /includes)
+When: The customer asks why the price is what it is.
+
+The price includes 18 mm melamine boards, edge banding on the visible edges, [Hardware], assembly and [Delivery/Installation]. It's built to your size, so it fits your space exactly.
+
+----------------------------------------
+
+08. Offer two options   (shortcut /options)
+When: The customer may want a lower price, or you want to give a choice.
+
+I can offer two options:
+A) [Option A], [Price A]
+B) [Option B], [Price B]
+Both are made to order and ready by [Delivery Date]. Which one suits you better?
+
+----------------------------------------
+
+09. Explain deposit and payment   (shortcut /deposit)
+When: Before or after sending the quote.
+
+To confirm the order I ask for a [Deposit %] deposit ([Deposit Amount]). I buy the materials with it and book your production date. The balance of [Balance Amount] is paid on delivery. I accept [Payment Methods].
+
+----------------------------------------
+
+10. Send a quote that needs a visit   (shortcut /visit)
+When: Big or complex jobs (wardrobes, kitchen units).
+
+For a [Furniture Type] this size I prefer to measure in person to avoid mistakes. I can visit on [Day] at [Time]. The visit [is free / costs [Visit Fee], deducted from the order if you confirm]. Does that work for you?
+
+----------------------------------------
+
+============================================================
+RESPECTFUL FOLLOW-UPS
+============================================================
+
+11. Gentle follow-up (day 2)   (shortcut /fu1)
+When: Two days after sending the quote, no reply.
+
+Hi [Customer Name], just checking if you had a chance to look at the quote for the [Furniture Type]. Happy to answer any questions or adjust something.
+
+----------------------------------------
+
+12. Useful follow-up (day 5)   (shortcut /fu2)
+When: Add something of value instead of just asking.
+
+Hi [Customer Name]! Here's a photo of the [Colour] board I'd use for your [Furniture Type], so you can see the real colour. Let me know what you think.
+
+----------------------------------------
+
+13. Planning follow-up (day 10)   (shortcut /fu3)
+When: Last follow-up before closing the quote.
+
+Hi [Customer Name], I'm planning next week's production. Should I keep a spot for your [Furniture Type], or close the quote for now? Either way is fine.
+
+----------------------------------------
+
+14. After "I'll think about it"   (shortcut /think)
+When: The customer says they need time.
+
+Of course, take your time. If it helps, I can send photos of similar pieces or answer any question. The quote is valid until [Valid Until].
+
+----------------------------------------
+
+15. Close politely after a "no"   (shortcut /close)
+When: The customer declines or chooses someone else. Then stop.
+
+No problem at all, thank you for letting me know, [Customer Name]. If you need furniture in the future, I'll be happy to help. Have a great day!
+
+----------------------------------------
+
+============================================================
+PRICE, TIMING AND CUSTOMIZATION OBJECTIONS
+============================================================
+
+16. "It's too expensive"   (shortcut /expensive)
+When: The customer says the price is high.
+
+I understand. The price reflects made-to-measure work and good materials. If you'd like to spend less, I can [simpler option: standard size / no installation / pick-up], which brings it to [Lower Price]. Would that help?
+
+----------------------------------------
+
+17. "I found it cheaper"   (shortcut /cheaper)
+When: The customer compares with a ready-made or another maker.
+
+Thanks for telling me. Ready-made furniture can be cheaper, but it comes in fixed sizes and colours. Mine is built for your space with [Board Type] and [Hardware]. If size and finish matter to you, I think it's worth it. If not, I understand completely.
+
+----------------------------------------
+
+18. "Can you make it faster?"   (shortcut /faster)
+When: The customer needs it sooner than your date.
+
+I'd love to help. My current date is [Delivery Date]. I can check if [Faster Date] is possible [with a rush fee of [Rush Fee] / if we keep the standard colour]. I'll confirm today, and I'll only promise a date I can keep.
+
+----------------------------------------
+
+19. "Can you change the design?"   (shortcut /change)
+When: The customer asks for a change you're not sure about.
+
+Good idea. Colour, handles and finish are easy to change. For changes in size or structure I need to check that the piece stays strong and stable. Let me look at it and I'll confirm by [Time/Day], with the price if it changes.
+
+----------------------------------------
+
+20. "Do you give a guarantee?"   (shortcut /guarantee)
+When: The customer wants reassurance about quality.
+
+Yes. I give a [Warranty Period] warranty on assembly and hardware against defects in my work, under normal use. I'll send it to you in writing with the order confirmation.
+
+----------------------------------------
+
+============================================================
+ORDER CONFIRMATION, AFTER-SALE AND REFERRALS
+============================================================
+
+21. Confirm the order   (shortcut /confirm)
+When: The customer said yes.
+
+Great, thank you [Customer Name]! Here's your order summary:
+• [Furniture Type], [Size], [Colour]
+• Total: [Price], deposit [Deposit Amount], balance [Balance Amount] on delivery
+• Delivery: [Delivery Date] at [Address]
+Please reply "confirmed" and I'll start as soon as the deposit arrives.
+
+----------------------------------------
+
+22. Deposit received and progress   (shortcut /progress)
+When: After the deposit, and during production.
+
+Deposit received, thank you! Your [Furniture Type] is now in production. I'll send you a photo when the parts are cut, and confirm the delivery time on [Day].
+
+----------------------------------------
+
+23. Delivery day   (shortcut /delivery)
+When: The day before or the morning of delivery.
+
+Hi [Customer Name]! Your [Furniture Type] is ready. I'll be there on [Day] between [Time Window]. Please make sure there's room to carry it in. The balance is [Balance Amount]. See you soon!
+
+----------------------------------------
+
+24. Check after delivery   (shortcut /check)
+When: 2 to 3 days after delivery.
+
+Hi [Customer Name], how is the [Furniture Type] working out? If any door or drawer needs a small adjustment, let me know and I'll take care of it.
+
+----------------------------------------
+
+25. Ask for a review and referral   (shortcut /referral)
+When: When the customer is happy (2 to 7 days after delivery).
+
+I'm really glad you like it! Would you mind writing a couple of lines about your experience? And if you know someone who needs furniture, I'd be grateful if you shared my number. Thank you for trusting my work!
+
+----------------------------------------
